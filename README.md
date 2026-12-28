@@ -22,20 +22,6 @@ Open the Steam store page and Mappex in the same browser profile. Steam’s desk
 
 Return to the game and choose **Check access** if needed. Full insights are available with active Mappex Pro or access to that game’s report. If a report you own opens but another one stays locked, check that the signed-in account has an active Pro subscription before ordering anything.
 
-<details>
-<summary>Установка, обновление и вход на русском</summary>
-
-1. Скачайте **Mappex-for-Steam-1.0.2.zip** по ссылке вверху и распакуйте его. В Windows нажмите правой кнопкой по архиву и выберите **Извлечь всё**.
-2. В Chrome откройте `chrome://extensions` и включите **Режим разработчика**.
-3. Перетащите **всю распакованную папку** на эту страницу. Файл `manifest.json` должен лежать прямо в ней. Если браузер просит выбрать файл или пишет, что манифест не найден, отмените выбор и перетащите папку целиком.
-4. Обновите страницу игры в браузере. Для проверки откройте [Nine Sols](https://store.steampowered.com/app/1809540/Nine_Sols/) — полный разбор доступен без входа.
-
-**Обновление.** Замените файлы в прежней папке, перезагрузите расширение на странице `chrome://extensions` и обновите страницу игры.
-
-**Вход.** У клиента Steam и Chrome разные сессии. Откройте игру и ссылку из письма в одном профиле браузера. Если письмо открылось в другом браузере, запросите новую ссылку и откройте её в нужном профиле. Никому её не пересылайте. Вернитесь к игре и нажмите **Проверить доступ**. Для полного доступа нужен активный Pro или доступ к конкретному отчёту.
-
-</details>
-
 ## Explore Nine Sols
 
 Select a screenshot to view it at full size.
