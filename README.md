@@ -2,13 +2,13 @@
 
 See what players praise and criticize before buying a game. Mappex adds a short review summary, satisfaction scores and searchable insights directly to Steam store pages.
 
-**[Download Mappex for Steam 1.0.3](https://github.com/MappexAI/mappex-for-steam/releases/download/v1.0.3/Mappex-for-Steam-1.0.3.zip)** · [Release notes](https://github.com/MappexAI/mappex-for-steam/releases/latest)
+**[Download Mappex for Steam 1.0.4](https://github.com/MappexAI/mappex-for-steam/releases/download/v1.0.4/Mappex-for-Steam-1.0.4.zip)** · [Release notes](https://github.com/MappexAI/mappex-for-steam/releases/latest)
 
 ![Mappex on the Nine Sols Steam page showing the Short Read, Play if and Avoid if lists, and satisfaction scores by topic](screenshots/01-overview.png)
 
 ## Install in Chrome
 
-1. Download **Mappex-for-Steam-1.0.3.zip** using the link above. GitHub’s automatic “Source code” archives do not include the extension.
+1. Download **Mappex-for-Steam-1.0.4.zip** using the link above. GitHub’s automatic “Source code” archives do not include the extension.
 2. Extract the ZIP into a permanent local folder. On Windows, right-click the ZIP and choose **Extract All**.
 3. Open `chrome://extensions` in Chrome and enable **Developer mode**.
 4. Drag the **whole extracted folder** onto that page, or click **Load unpacked** and select the folder. The folder should contain `manifest.json` directly. If Chrome asks for a file or says the manifest is missing, cancel and drag the folder instead. Do not select the JSON file or ZIP.
@@ -20,7 +20,7 @@ See what players praise and criticize before buying a game. Mappex adds a short 
 
 Open the Steam store page and Mappex in the same browser profile. Steam’s desktop browser and Chrome have separate sessions. If your mail app opens a different browser, open a fresh sign-in link in the profile running the extension. Keep that link private. For the simplest setup, use Chrome for both.
 
-Return to the game and choose **Check access** if needed. Full insights are available with active Mappex Pro or access to that game’s report. If a report you own opens but another one stays locked, check that the signed-in account has an active Pro subscription before ordering anything.
+Return to Steam after signing in or unlocking a report. Mappex checks access automatically. Free demos are labeled. For other games, you can unlock a single report for the price shown or use Mappex Pro. You’ll confirm the purchase on Mappex before spending credits.
 
 ## Explore Nine Sols
 
